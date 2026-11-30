@@ -3,6 +3,10 @@
 **Tools:** MySQL (MySQL Workbench) · Tableau Public · Excel source files
 **Dashboard:** [View the 3 dashboards on Tableau Public](https://public.tableau.com/app/profile/manasi.kole7992/viz/TelecomCustomerChurnRevenue-at-RiskAnalysis/1_ChurnOverview28_4ofcustomersleftcosting139Kamonth_1)
 
+[![Churn Overview dashboard](https://public.tableau.com/static/images/Te/TelecomCustomerChurnRevenue-at-RiskAnalysis/1_ChurnOverview28_4ofcustomersleftcosting139Kamonth_1/1.png)](https://public.tableau.com/app/profile/manasi.kole7992/viz/TelecomCustomerChurnRevenue-at-RiskAnalysis/1_ChurnOverview28_4ofcustomersleftcosting139Kamonth_1)
+
+*Click the image to open all 3 interactive dashboards: Churn Overview, Churn Drivers, and At-Risk Customers & Action Plan.*
+
 ## The business problem
 A California telecom company lost more than 1 in 4 of its customers in one quarter.
 Leadership wants to know:
