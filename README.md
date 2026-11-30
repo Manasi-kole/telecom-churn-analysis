@@ -95,6 +95,7 @@ Tested on past customers, churn rises from **4.0% (0 points) to 73.8% (4 points)
 ```
 
 ## How to run it
-1. Open **MySQL Workbench** → *File → Run SQL Script* → `mysql/00_create_tables_and_load_data.sql` (unzip `00_create_tables_and_load_data.zip` first).
-2. Open and run `01`, `02` and `03` in order (Ctrl + Shift + Enter runs a whole file).
-3. In Tableau, connect to `tableau/telco_customer_360.csv`.
+1. Unzip `mysql/00_create_tables_and_load_data.zip`.
+2. In **MySQL Workbench**, open each file with *File → Open* and click **Run**, in order: `00`, `01`, `02`, `03`.
+3. Each query's output appears in its own result tab and matches the CSV with the same name in `results/`.
+4. In Tableau, connect to `tableau/telco_customer_360.csv`.
