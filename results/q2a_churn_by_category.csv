@@ -1,0 +1,6 @@
+churn_category,churned_customers,pct_of_churn,monthly_revenue_lost
+Competitor,841,45.0,64529.0
+Attitude,314,16.8,22276.0
+Dissatisfaction,303,16.2,22484.0
+Price,211,11.3,14751.0
+Other,200,10.7,15091.0

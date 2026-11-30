@@ -1,0 +1,5 @@
+internet_type,customers,churn_rate_pct
+Fiber Optic,2934,42.1
+Cable,774,27.5
+DSL,1537,20.0
+No Internet,1344,8.4

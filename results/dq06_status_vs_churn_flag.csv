@@ -1,0 +1,4 @@
+customer_status,churn_label,churn_value,customers
+Churned,Yes,1,1869
+Joined,No,0,454
+Stayed,No,0,4720

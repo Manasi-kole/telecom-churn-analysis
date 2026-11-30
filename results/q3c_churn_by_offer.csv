@@ -1,0 +1,7 @@
+offer,customers,avg_tenure_months,churn_rate_pct
+Offer E,630,4.3,67.6
+No Offer,3598,33.9,29.2
+Offer D,602,16.0,26.7
+Offer C,415,30.8,22.9
+Offer B,824,53.4,12.3
+Offer A,520,70.0,6.7

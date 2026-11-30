@@ -1,0 +1,4 @@
+payment_method,customers,churn_rate_pct
+Mailed Check,343,41.4
+Bank Withdrawal,3728,35.6
+Credit Card,2518,15.8

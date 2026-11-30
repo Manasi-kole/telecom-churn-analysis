@@ -1,0 +1,4 @@
+customer_status,customers,min_tenure,max_tenure
+Churned,1869,1,72
+Stayed,4720,4,72
+Joined,454,1,3

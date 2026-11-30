@@ -1,0 +1,17 @@
+churn_rank,city,customers,churned_customers,churn_rate_pct,pct_lost_to_competitor
+1,San Diego,278,185.0,66.5,82.2
+2,Fallbrook,41,26.0,63.4,88.5
+3,Temecula,36,22.0,61.1,81.8
+4,Glendale,34,13.0,38.2,30.8
+5,Escondido,48,16.0,33.3,87.5
+6,San Francisco,97,31.0,32.0,54.8
+7,Pasadena,30,9.0,30.0,66.7
+8,Stockton,41,12.0,29.3,50.0
+9,Berkeley,31,9.0,29.0,44.4
+10,Los Angeles,275,78.0,28.4,50.0
+11,Oakland,47,13.0,27.7,23.1
+12,San Jose,110,29.0,26.4,51.7
+13,Long Beach,58,15.0,25.9,20.0
+14,Sacramento,102,26.0,25.5,69.2
+15,Fresno,61,13.0,21.3,15.4
+16,Bakersfield,35,2.0,5.7,50.0

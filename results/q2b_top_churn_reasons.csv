@@ -1,0 +1,11 @@
+reason_rank,churn_reason,churned_customers,monthly_revenue_lost
+1,Competitor had better devices,313,24073.0
+2,Competitor made better offer,311,23427.0
+3,Attitude of support person,220,15186.0
+4,Don't know,130,9752.0
+5,Competitor offered more data,117,9452.0
+6,Competitor offered higher download speeds,100,7577.0
+7,Attitude of service provider,94,7089.0
+8,Price too high,78,5917.0
+9,Product dissatisfaction,77,6089.0
+10,Network reliability,72,5389.0

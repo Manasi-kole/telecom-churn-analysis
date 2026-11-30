@@ -1,0 +1,4 @@
+risk_level,customers,monthly_revenue_at_stake,high_value_customers
+1. High (4-6 points),445,26255.0,124.0
+2. Medium (3 points),894,54761.0,277.0
+3. Low (0-2 points),3835,235970.0,1618.0
